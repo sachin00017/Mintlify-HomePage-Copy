@@ -1,0 +1,1 @@
+https://mintlifyhomepagecopy.netlify.app/
